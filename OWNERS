@@ -1,0 +1,4 @@
+include platform/system/core:main:/janitors/OWNERS
+
+cyhanish@google.com
+sethmo@google.com
