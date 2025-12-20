@@ -29,5 +29,13 @@ java_library {
     ],
     sdk_version: "36",
     min_sdk_version: "26",
-    visibility: ["//frameworks/base/core/java"],
+    visibility: [
+        "//frameworks/base/core/java",
+        "//vendor:__subpackages__",
+    ],
+}
+
+filegroup {
+    name: "keyattestation_roots",
+    srcs: ["roots.json"],
 }
