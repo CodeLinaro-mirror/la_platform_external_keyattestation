@@ -31,6 +31,7 @@ java_library {
     min_sdk_version: "26",
     visibility: [
         "//frameworks/base/core/java",
+        "//packages/apps/Settings:__subpackages__",
         "//vendor:__subpackages__",
     ],
 }
